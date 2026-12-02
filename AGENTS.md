@@ -28,3 +28,5 @@ use the editor.
   own key and store it in Secrets.
 - **Secrets.** Lovable manages them. Do not put secret values in the repo.
 <!-- LOVABLE:END -->
+
+Keep single-page personal celebrations in the index route, with visual tokens and custom presentation styles centralized in `src/styles.css`; this keeps compact experiences self-contained and visually consistent.
